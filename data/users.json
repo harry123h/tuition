@@ -1,0 +1,20 @@
+[
+  {
+    "id": "admin1",
+    "username": "admin",
+    "password": "admin123",
+    "type": "admin",
+    "profilePic": "https://via.placeholder.com/50",
+    "email": "admin@coaching.com",
+    "createdAt": "2025-08-03T11:46:34.932Z"
+  },
+  {
+    "id": "admin_1754221629678_760b2rp7z",
+    "username": "harry",
+    "password": "123456",
+    "type": "admin",
+    "profilePic": "https://via.placeholder.com/50",
+    "createdAt": "2025-08-03T11:47:09.678Z",
+    "email": "harry@coaching.com"
+  }
+]
